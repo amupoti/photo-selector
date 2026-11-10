@@ -1,0 +1,12 @@
+Pillow>=10.0.0
+opencv-python-headless>=4.8.0
+imagehash>=4.3.1
+numpy>=1.24.0
+tqdm>=4.66.0
+requests>=2.31.0
+
+# Optional but recommended: enables semantic screenshot/document detection
+# and aesthetic/interest scoring via zero-shot CLIP. Without these the
+# script falls back to purely technical scoring (sharpness/resolution).
+open_clip_torch>=2.24.0
+torch>=2.2.0
