@@ -176,3 +176,7 @@ Run the fast suite (`pytest -m "not clip"`) after any change to
   merging into one folder**: adjust `--location-cluster-km`. Higher = more
   photos merged into the same `location_NN` folder; `0` disables location
   subfolders entirely (photos stay directly under the month folder).
+
+## License
+
+[MIT](LICENSE)
